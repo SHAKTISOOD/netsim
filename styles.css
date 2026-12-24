@@ -48,6 +48,9 @@ button { cursor: pointer; }
 .brand p { white-space: nowrap; margin-top: .3rem; font-size: .9rem; }
 /* System fonts vary in width: the tagline gives way first, the controls never do. */
 .tagline { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: clip; font-style: italic; white-space: nowrap; padding: 0 .3rem 0 1.2rem; }
+.brand .credit { margin-top: .1rem; color: var(--muted); }
+.credit a { color: #ffd27a; font-weight: 600; text-decoration: none; }
+.credit a:hover { text-decoration: underline; }
 .tagline p:first-child { font-size: 1.12rem; }
 .tagline i { margin: 0 .25rem; }
 .tagline p:last-child { color: #ffe08a; font-size: .95rem; }

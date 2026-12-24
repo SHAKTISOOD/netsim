@@ -3,13 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>NetSim: network simulation platform</title>
+  <title>NetSim: network simulator by SHAKTI SOOD</title>
   <!-- Only this site's own files may load or run. No inline script, no network calls. -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' data:; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
-  <meta name="description" content="Browser-based packet routing and network congestion simulator. Dijkstra, Bellman-Ford, drop-tail queues and TCP slow start in vanilla JavaScript.">
+  <meta name="description" content="NetSim is a browser-based packet routing, congestion and network security simulator made by SHAKTI SOOD. Dijkstra, Bellman-Ford, TCP, firewalls and DDoS defence in vanilla JavaScript.">
+  <meta name="author" content="SHAKTI SOOD">
+  <meta name="creator" content="SHAKTI SOOD">
+  <link rel="author" href="https://github.com/SHAKTISOOD">
+  <link rel="canonical" href="https://shaktisood.github.io/netsim/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NetSim by SHAKTI SOOD">
+  <meta property="og:description" content="NetSim is a browser-based packet routing, congestion and network security simulator made by SHAKTI SOOD.">
+  <meta property="og:url" content="https://shaktisood.github.io/netsim/">
+  <meta property="og:image" content="https://shaktisood.github.io/netsim/docs/screenshot.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "NetSim",
+    "url": "https://shaktisood.github.io/netsim/",
+    "description": "NetSim is a browser-based packet routing, congestion and network security simulator made by SHAKTI SOOD.",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Any",
+    "author": { "@type": "Person", "name": "SHAKTI SOOD", "url": "https://github.com/SHAKTISOOD" },
+    "creator": { "@type": "Person", "name": "SHAKTI SOOD", "url": "https://github.com/SHAKTISOOD" }
+  }
+  </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23040814'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%231f7dff'/%3E%3Cellipse cx='16' cy='16' rx='14' ry='4.5' transform='rotate(-25 16 16)' fill='none' stroke='%23b05cff' stroke-width='2'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v=2.2">
+  <link rel="stylesheet" href="styles.css?v=2.3">
 </head>
 <body>
 
@@ -72,7 +94,7 @@
         <path d="M50 34c10 5 22 2 32-6M47 45c12 5 27 1 38-8" fill="none" stroke="#bfe8ff" stroke-opacity=".5" stroke-width="2"/>
         <path d="M18.5 62.2C24 68 48 61 72 50s43-28 41.6-31" fill="none" stroke="url(#gR)" stroke-width="4"/>
       </svg>
-      <div><h1>Net<span>Sim</span></h1><p>Next-Gen Network Simulation Platform</p></div>
+      <div><h1>Net<span>Sim</span></h1><p>Next-Gen Network Simulation Platform</p><p class="credit">Made by <a href="https://github.com/SHAKTISOOD" target="_blank" rel="author noopener">SHAKTI SOOD</a></p></div>
     </div>
     <div class="tagline"><p>Simulate <i>•</i> Analyze <i>•</i> Optimize</p><p>Build Smarter Networks, Faster.</p></div>
     <label class="pill scenario">
@@ -299,6 +321,6 @@
 </dialog>
 <div id="toasts" role="status" aria-live="polite"></div>
 <div class="menu" id="menu" role="menu" hidden></div>
-<script src="app.js?v=2.2"></script>
+<script src="app.js?v=2.3"></script>
 </body>
 </html>

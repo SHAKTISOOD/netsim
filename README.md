@@ -1,5 +1,7 @@
 # NetSim
 
+**Made by [SHAKTI SOOD](https://github.com/SHAKTISOOD)**
+
 A network simulator that runs entirely in the browser. Build a topology, send traffic, cut links, launch attacks and watch routing, congestion control and firewalls respond.
 
 Plain HTML, CSS and JavaScript. No libraries, no build step, no backend.
@@ -53,6 +55,10 @@ Imported files are treated as untrusted. Only known keys are accepted, every val
 - TLS is a per-link setting and its ciphertext is illustrative, not real cryptography.
 - ACKs return without queueing.
 - All attacks are simulated. NetSim sends no network traffic.
+
+## Author
+
+NetSim is made by SHAKTI SOOD ([@SHAKTISOOD](https://github.com/SHAKTISOOD)).
 
 ## Credits
 
