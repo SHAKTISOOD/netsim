@@ -46,11 +46,12 @@ button { cursor: pointer; }
 .brand h1 { font-size: 2.9rem; line-height: 1; font-weight: 800; letter-spacing: -.035em; }
 .brand h1 span { background: linear-gradient(90deg, #7a5cff, #b45cff); background-clip: text; -webkit-background-clip: text; color: transparent; }
 .brand p { white-space: nowrap; margin-top: .3rem; font-size: .9rem; }
-.tagline { font-style: italic; white-space: nowrap; padding-left: 1.5rem; }
+/* System fonts vary in width: the tagline gives way first, the controls never do. */
+.tagline { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: clip; font-style: italic; white-space: nowrap; padding-left: 1.5rem; }
 .tagline p:first-child { font-size: 1.3rem; }
 .tagline i { margin: 0 .5rem; }
 .tagline p:last-child { color: #ffe08a; font-size: .95rem; }
-.topbar-right { margin-left: auto; display: flex; align-items: center; gap: .7rem; }
+.topbar-right { flex: none; margin-left: auto; display: flex; align-items: center; gap: .7rem; }
 .pill {
   display: flex; align-items: center; gap: .6rem; height: 3.1rem; padding: 0 1.2rem; white-space: nowrap;
   background: #030816e6; border: 1.5px solid #2a78ff; border-radius: 1.6rem;
@@ -68,7 +69,7 @@ button { cursor: pointer; }
 .avatar { border-color: #ffb54a; background: linear-gradient(135deg, #a24bff, #5b3bd8); font-weight: 700; font-size: 1.1rem; }
 
 /* ---------- Toolbar and buttons ---------- */
-.toolbar { display: flex; align-items: center; justify-content: space-between; padding: .5rem 1rem; white-space: nowrap; font-size: 1.03rem; }
+.toolbar { display: flex; align-items: center; justify-content: space-between; min-width: 0; padding: .5rem 1rem; white-space: nowrap; font-size: 1.03rem; }
 .group { display: flex; align-items: center; gap: .8rem; }
 .group.tight { gap: .6rem; }
 .toolbar > .group + .group { border-left: 1.5px solid #45608f; padding-left: 1.5rem; min-height: 2.4rem; }
@@ -191,9 +192,9 @@ select { height: 2rem; min-width: 6rem; padding: 0 .4rem; background: #061028; b
 
 /* ---------- Metrics ---------- */
 .live { margin-left: auto; }
-.metrics { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin: .35rem -.3rem .4rem; }
+.metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin: .35rem -.3rem .4rem; }
 .metrics div {
-  display: grid; grid-template-columns: 2.1rem 1fr; align-content: center; min-height: 4.35rem; padding: .3rem .5rem; border-radius: .65rem;
+  display: grid; grid-template-columns: 2.1rem minmax(0, 1fr); align-content: center; overflow: hidden; min-height: 4.35rem; padding: .3rem .5rem; border-radius: .65rem;
   background: linear-gradient(135deg, color-mix(in srgb, var(--m) 26%, #050b1b), #050b1b 85%); border: 1.5px solid color-mix(in srgb, var(--m) 60%, #0a1430);
 }
 .m-blue { --m: #1f7dff; --i: var(--cyan); } .m-green { --m: #14a83c; --i: var(--green); } .m-red { --m: #c01832; --i: #ff3b50; } .m-violet { --m: #7a2cf0; --i: #c07bff; }
@@ -273,8 +274,8 @@ input.invalid { border-color: var(--red) !important; box-shadow: 0 0 .5rem #ff2d
 .packets { display: flex; justify-content: space-between; }
 
 /* ---------- Scenarios, packet card, notices ---------- */
-.pill.scenario { margin-left: auto; padding: 0 .7rem; }
-.scenario select { width: 13.6rem; border: 0; background: #061028; }
+.pill.scenario { flex: 0 1 auto; min-width: 9rem; margin-left: auto; padding: 0 .7rem; }
+.scenario select { flex: 0 1 13.6rem; min-width: 0; width: 13.6rem; border: 0; background: #061028; }
 .scenario + .topbar-right { margin-left: 0; }
 #scenarioCard { top: 4.6rem; left: .8rem; width: 18.4rem; padding: .45rem .8rem .5rem; font-size: .86rem; }
 #scenarioCard > div { display: flex; gap: .5rem; margin-top: .4rem; }
@@ -321,7 +322,7 @@ dialog h2 { display: flex; align-items: center; font-size: 1.2rem; margin-bottom
   .tagline { padding-left: .8rem; }
   .tagline p:first-child { font-size: 1.05rem; }
   .tagline i { margin: 0 .15rem; }
-  .scenario select { width: 12.6rem; }
+  .scenario select { flex-basis: 12.6rem; }
   .pill { padding: 0 .9rem; }
   .toolbar { font-size: .93rem; padding-inline: .7rem; }
   .toolbar .btn { padding: 0 .75rem; }
