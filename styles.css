@@ -47,9 +47,9 @@ button { cursor: pointer; }
 .brand h1 span { background: linear-gradient(90deg, #7a5cff, #b45cff); background-clip: text; -webkit-background-clip: text; color: transparent; }
 .brand p { white-space: nowrap; margin-top: .3rem; font-size: .9rem; }
 /* System fonts vary in width: the tagline gives way first, the controls never do. */
-.tagline { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: clip; font-style: italic; white-space: nowrap; padding-left: 1.5rem; }
-.tagline p:first-child { font-size: 1.3rem; }
-.tagline i { margin: 0 .5rem; }
+.tagline { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: clip; font-style: italic; white-space: nowrap; padding: 0 .3rem 0 1.2rem; }
+.tagline p:first-child { font-size: 1.12rem; }
+.tagline i { margin: 0 .25rem; }
 .tagline p:last-child { color: #ffe08a; font-size: .95rem; }
 .topbar-right { flex: none; margin-left: auto; display: flex; align-items: center; gap: .7rem; }
 .pill {
@@ -194,12 +194,12 @@ select { height: 2rem; min-width: 6rem; padding: 0 .4rem; background: #061028; b
 .live { margin-left: auto; }
 .metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin: .35rem -.3rem .4rem; }
 .metrics div {
-  display: grid; grid-template-columns: 2.1rem minmax(0, 1fr); align-content: center; overflow: hidden; min-height: 4.35rem; padding: .3rem .5rem; border-radius: .65rem;
+  display: grid; grid-template-columns: 2rem minmax(0, 1fr); align-content: center; overflow: hidden; min-height: 4.35rem; padding: .3rem .5rem; border-radius: .65rem;
   background: linear-gradient(135deg, color-mix(in srgb, var(--m) 26%, #050b1b), #050b1b 85%); border: 1.5px solid color-mix(in srgb, var(--m) 60%, #0a1430);
 }
 .m-blue { --m: #1f7dff; --i: var(--cyan); } .m-green { --m: #14a83c; --i: var(--green); } .m-red { --m: #c01832; --i: #ff3b50; } .m-violet { --m: #7a2cf0; --i: #c07bff; }
 .metrics .ico { grid-row: 1 / 4; align-self: center; width: 1.75rem; height: 1.75rem; color: var(--i); filter: drop-shadow(0 0 .3rem var(--i)); }
-.metrics span { font-size: .82rem; white-space: nowrap; }
+.metrics span { font-size: .78rem; letter-spacing: -.01em; white-space: nowrap; }
 .metrics b { font-size: 1.42rem; line-height: 1.2; font-weight: 700; font-variant-numeric: tabular-nums; }
 .metrics small { font-size: .82rem; font-weight: 600; min-height: 1.05rem; color: var(--muted); }
 .metrics .good { color: var(--green); } .metrics .poor { color: var(--gold); } .m-red small { color: #ff6b7b; }
